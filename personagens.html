@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personagens | GAE Comic</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <h1>GAE Comic</h1>
+            <p>Uma história de Eeveelutions</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="capitulos.html">Capítulos</a>
+            <a href="personagens.html">Personagens</a>
+            <a href="curiosidades.html">Curiosidades</a>
+        </nav>
+
+    </header>
+
+
+    <!-- TÍTULO -->
+
+    <main>
+
+        <section class="personagens-topo">
+
+            <center><p class="subtitulo">ELENCO PRINCIPAL</p>
+
+            <h2>Personagens</h2>
+
+            <p>
+                Conheça os personagens que fazem parte da história de GAE Comic.
+                Clique em uma imagem para conhecer mais sobre cada um.
+            </p><center>
+
+        </section>
+
+
+        <!-- PERSONAGENS -->
+
+        <section class="lista-personagens">
+
+
+            <!-- LEFY -->
+
+            <div class="personagem-card">
+
+                <div class="personagem-imagem"
+                     onclick="abrirPersonagem('lefy')">
+
+                    <img src="imagens/personagens/lefy.jpeg"
+                         alt="Lefy">
+
+                    <div class="imagem-hover">
+                        <span>Ver personagem</span>
+                    </div>
+
+                </div>
+
+                <h3>Lefy</h3>
+
+                <p>Leafeon • Irmão de Glacius</p>
+
+            </div>
+
+
+            <!-- GLACIUS -->
+
+            <div class="personagem-card">
+
+                <div class="personagem-imagem"
+                     onclick="abrirPersonagem('glacius')">
+
+                    <img src="imagens/personagens/glacius.jpeg"
+                         alt="Glacius">
+
+                    <div class="imagem-hover">
+                        <span>Ver personagem</span>
+                    </div>
+
+                </div>
+
+                <h3>Glacius</h3>
+
+                <p>Glaceon • Irmão de Lefy</p>
+
+            </div>
+
+
+            <!-- GWEN -->
+
+            <div class="personagem-card">
+
+                <div class="personagem-imagem"
+                     onclick="abrirPersonagem('gwen')">
+
+                    <img src="imagens/personagens/gwen."
+                         alt="Gwen">
+
+                    <div class="imagem-hover">
+                        <span>Ver personagem</span>
+                    </div>
+
+                </div>
+
+                <h3>Gwen</h3>
+
+                <p>Sylveon • Mãe de Lefy e Glacius</p>
+
+            </div>
+
+
+            <!-- JOEL -->
+
+            <div class="personagem-card">
+
+                <div class="personagem-imagem"
+                     onclick="abrirPersonagem('joel')">
+
+                    <img src="imagens/personagens/joel.png"
+                         alt="Joel">
+
+                    <div class="imagem-hover">
+                        <span>Ver personagem</span>
+                    </div>
+
+                </div>
+
+                <h3>Joel</h3>
+
+                <p>Jolteon • Pai de Lefy e Glacius</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JANELA DE DESCRIÇÃO -->
+
+    <div id="modalPersonagem" class="modal">
+
+        <div class="modal-conteudo">
+
+            <button class="fechar"
+                    onclick="fecharPersonagem()">
+                ×
+            </button>
+
+            <div class="modal-imagem">
+
+                <img id="imagemModal"
+                     src=""
+                     alt="Personagem">
+
+            </div>
+
+            <div class="modal-texto">
+
+                <p id="tipoModal"
+                   class="tipo-personagem">
+                </p>
+
+                <h2 id="nomeModal"></h2>
+
+                <p id="descricaoModal"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <h2>GAE Comic</h2>
+
+        <p>
+            Uma história original criada para a House de Eeveelutions.
+        </p>
+
+        <p class="copyright">
+            © 2026 GAE Comic — Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const personagens = {
+
+            lefy: {
+
+                nome: "Lefy",
+
+                tipo: "Leafeon • Irmão de Glacius",
+
+                imagem: "imagens/personagens/lefy.jpeg",
+
+                descricao:
+                "Lefy é um jovem Leafeon que decidiu se tornar um Explorador após descobrir a organização responsável por investigar os Cristais Negros. Depois de um longo treinamento, ele conseguiu entrar para a 16ª formação. Apesar de ainda ser inexperiente, Lefy possui uma personalidade determinada e gosta de ajudar aqueles que precisam. Sua relação com seu irmão Glacius é extremamente próxima, tendo crescido ao lado dele desde que eram pequenos."
+            },
+
+
+            glacius: {
+
+                nome: "Glacius",
+
+                tipo: "Glaceon • Irmão de Lefy",
+
+                imagem: "imagens/personagens/glacius.jpeg",
+
+                descricao:
+                "Glacius é o irmão de Lefy. Desde pequeno, os dois cresceram juntos e acabaram se tornando inseparáveis. Ele possui uma personalidade independente, irreverente e frequentemente se envolve em situações problemáticas. Costuma conseguir empregos diferentes, mas sua personalidade explosiva e seu jeito de fazer as coisas acabam causando problemas. Apesar das brincadeiras e provocações, Glacius se importa profundamente com seu irmão."
+            },
+
+
+            gwen: {
+
+                nome: "Gwen",
+
+                tipo: "Sylveon • Mãe de Lefy e Glacius",
+
+                imagem: "imagens/personagens/gwen.png",
+
+                descricao:
+                "Gwen é uma Sylveon nascida em Lunares. Ela possui detalhes roxos em sua pelagem, uma pequena touca rosa e uma marca ao redor de um dos olhos. Gwen passou por um passado difícil, incluindo o abandono de seu antigo treinador e problemas com uma dívida. Durante muito tempo, tornou-se uma Pokémon fechada, defensiva e extremamente desconfiada. Sua vida começou a mudar depois que conheceu Joel, que lentamente conseguiu conquistar sua confiança."
+            },
+
+
+            joel: {
+
+                nome: "Joel",
+
+                tipo: "Jolteon • Pai de Lefy e Glacius",
+
+                imagem: "imagens/personagens/joel.png",
+
+                descricao:
+                "Joel, cujo nome completo é Joelson, é um Jolteon nascido em Kanto que posteriormente foi para Lunares. Ele é conhecido por sua personalidade tranquila, paciente e compreensiva. Atualmente trabalha como professor para Pokémon jovens. Existem rumores de que ele teria sido o mesmo Jolteon que pertenceu ao famoso treinador Red, embora a verdade nunca tenha sido confirmada. Joel conheceu Gwen durante um dos momentos mais difíceis da vida dela e permaneceu ao seu lado até que ela conseguisse confiar novamente em alguém."
+            }
+
+        };
+
+
+        function abrirPersonagem(id) {
+
+            const personagem = personagens[id];
+
+            document.getElementById("nomeModal").textContent =
+                personagem.nome;
+
+            document.getElementById("tipoModal").textContent =
+                personagem.tipo;
+
+            document.getElementById("descricaoModal").textContent =
+                personagem.descricao;
+
+            document.getElementById("imagemModal").src =
+                personagem.imagem;
+
+            document.getElementById("imagemModal").alt =
+                personagem.nome;
+
+            document.getElementById("modalPersonagem")
+                .classList.add("ativo");
+
+            document.body.classList.add("sem-scroll");
+        }
+
+
+        function fecharPersonagem() {
+
+            document.getElementById("modalPersonagem")
+                .classList.remove("ativo");
+
+            document.body.classList.remove("sem-scroll");
+        }
+
+
+        /* Fecha clicando fora da janela */
+
+        document.getElementById("modalPersonagem")
+            .addEventListener("click", function(event) {
+
+                if (event.target === this) {
+
+                    fecharPersonagem();
+
+                }
+
+            });
+
+
+        /* Fecha usando ESC */
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+
+                fecharPersonagem();
+
+            }
+
+        });
+
+    </script>
+<button id="voltarTopo" class="voltar-topo" aria-label="Voltar ao topo">
+    ↑
+</button>
+
+<script>
+    const botaoTopo = document.getElementById("voltarTopo");
+
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 350) {
+            botaoTopo.classList.add("mostrar");
+        } else {
+            botaoTopo.classList.remove("mostrar");
+        }
+    });
+
+    botaoTopo.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
+
+</body>
+
+</html>
+```
